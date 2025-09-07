@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Grown Kitchen </title>
+  <link rel="shortcut icon" href="assets/image/logo/logo4.png" type="image/x-icon">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+</head>
+
+<body>
+
+  <!-- Navbar -->
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-dark">
+    <div class="container">
+      <!-- Logo -->
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+        <img src="assets/image/logo/logo4.png" alt="TGK Logo">
+      </a>
+
+      <!-- Toggler -->
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav Links -->
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <!-- <li class="nav-item"><a class="nav-link" href="venue.html">Our Venue</a></li> -->
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+          <!-- Social Icons -->
+          <li class="nav-item d-flex ms-lg-3 gap-2">
+            <a class="btn btn-outline-light btn-sm rounded-circle d-flex align-items-center justify-content-center"
+              href="https://www.facebook.com/people/The-Grown-Kitchen/61579267481612/#">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a class="btn btn-outline-light btn-sm rounded-circle d-flex align-items-center justify-content-center"
+              href="https://www.instagram.com/thegrownkitchen/">
+              <i class="bi bi-instagram"></i>
+            </a>
+
+            <a class="btn btn-outline-light btn-sm rounded-circle d-flex align-items-center justify-content-center"
+              href="https://www.youtube.com/@TheGrownKitchen">
+              <i class="bi bi-youtube"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Custom CSS -->
+  <style>
+    /* Base navbar */
+    .navbar {
+      padding: 0.8rem 0;
+      background: transparent;
+      transition: background 0.4s ease, box-shadow 0.3s ease;
+    }
+
+    /* Navbar on scroll */
+    .navbar.scrolled {
+      background: #111 !important;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Brand text */
+    .brand-text {
+      font-size: 1.2rem;
+      letter-spacing: 1px;
+    }
+
+    /* Nav links */
+    .navbar-nav .nav-link {
+      color: #fff !important;
+      font-weight: 500;
+      padding: 0.5rem 1rem;
+      border-radius: 25px;
+      transition: all 0.3s ease;
+    }
+
+    .navbar-nav .nav-link:hover,
+    .navbar-nav .nav-link.active {
+      background: #fff;
+      color: #111 !important;
+    }
+
+    /* Social buttons */
+    .navbar .btn {
+      width: 35px;
+      height: 35px;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+    }
+
+    .navbar .btn:hover {
+      background: #fff;
+      color: #111;
+      border-color: #fff;
+      transform: scale(1.1);
+    }
+  </style>
+
+  <!-- Scroll Script -->
+  <script>
+    window.addEventListener("scroll", function () {
+      const navbar = document.querySelector(".navbar");
+      navbar.classList.toggle("scrolled", window.scrollY > 50);
+    });
+  </script>
+
+  <!-- Contact Info Section -->
+
+  <!-- Custom CSS for Dark Theme -->
+  <style>
+    .info-section-dark {
+      background: #0f0f0f;
+      padding: 60px 0;
+    }
+
+    .info-card-dark {
+      background: #1b1b1b;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.6);
+      transition: all 0.3s ease;
+      height: 100%;
+    }
+
+    .info-card-dark:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.8);
+    }
+
+    .icon-box-dark {
+      min-width: 65px;
+      height: 65px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #ffb347, #ffcc33);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #111;
+      font-size: 1.5rem;
+      margin-right: 15px;
+      box-shadow: 0 4px 12px rgba(255, 193, 7, 0.5);
+    }
+
+    .info-text-dark h4 {
+      margin-top: 50px;
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+
+    .info-text-dark p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #ccc;
+      line-height: 1.5;
+    }
+
+    .info-text-dark a {
+      color: #ffcc33;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .info-text-dark a:hover {
+      color: #ffb347;
+    }
+  </style>
+
+
+
+  <section class="hero-text-section">
+    <h1>The Grown Kitchen</h1>
+    <h4>TGK All-Inclusive Event Catering Services</h4>
+    <p>
+      Where culinary artistry meets global inspiration, we bring
+      passion, precision, and perfection to every plate. From intimate
+      gatherings to grand celebrations, our premium catering
+      transforms events into unforgettable gourmet journeysfeaturing the finest international cuisines, crafted to
+      impress.
+    </p>
+  </section>
+
+
+  <section class="hero-text-section">
+    <h1>5 Decades of Culinary Excellence</h1>
+    <h4 class="">TGK – The Passion Statement</h4>
+    <p>
+      The Grown Kitchen (TGK) carries forward a legacy of three generations in the food industry,
+      beginning with the iconic brand “Halls,” famous for its ketchup and tinned fruits that became
+      staples in households across the country.
+    </p>
+    <p>
+      As celebrations and events flourished in banquet halls and farmhouses, TGK established itself
+      as a pioneer in the catering and events space, creating landmark brands such as Utsav and
+      Utsav Greens—synonymous with memorable occasions and grand hospitality.
+    </p>
+    <p>
+      Over the years, TGK expanded into diverse culinary ventures, including restaurants and
+      boutique hospitality projects, while continuously redefining food experiences. Building on
+      this heritage, TGK introduced <strong>Saltt</strong>—a gourmet catering company delivering
+      world-class, multi-cuisine menus for weddings, corporate gatherings, and special events
+      across North India.
+    </p>
+    <p>
+      Today, TGK has become a name that resonates with innovation and indulgence. Alongside
+      premium catering, <strong>TGK specializes in international desserts</strong>—crafting
+      decadent creations that bring global flavors to every celebration. From intimate gatherings
+      to large-scale events, TGK blends tradition with modern flair, ensuring unforgettable
+      culinary experiences.
+    </p>
+
+
+  </section>
+
+
+
+  <section class="about-section">
+    <div class="container-fluid">
+      <div class="row g-0">
+        <!-- Image Column -->
+        <div class="col-lg-6">
+          <img src="assets/image/menu/tgkabout1.jpg" alt="Table setup" class="about-image w-100 h-100"
+            style="border-top-right-radius: 290px; border: 5px white;">
+        </div>
+
+        <!-- Text Column -->
+        <div class="col-lg-6 d-flex align-items-center">
+          <div class="about-text px-5 py-4">
+            <h2>About Us</h2>
+            <h5>It’s Fine Dining We Suggest</h5>
+            <p>
+              We are proud to introduce The Grown Kitchen, a culinary powerhouse led by Pradeep Negi and his
+              expert team. As pioneers in luxury outdoor catering, we bring a world of authentic, premium, and
+              internationally inspired cuisines to your table. Every dish is a masterpiece, meticulously curated by
+              our renowned chefs to deliver an extraordinary gastronomic experience.
+            </p>
+            <div class="about-buttons">
+              <a href="assets/image/gallery/TGK.pdf" class="btn btn-light">Know More</a>
+              <a href="assets/image/gallery/_Presentation of TGk (1).pdf" class="btn btn-outline-light">Company
+                Profile</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+
+
+  <!-- Footer Section -->
+  <footer class="sc-footer text-light pt-5">
+    <div class="container">
+      <div class="row gy-4 align-items-center">
+
+        <!-- Left Column: Contact Info -->
+        <div class="col-lg-6">
+          <h2 class="fw-bold mb-3">Contact Us</h2>
+          <p class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i> House No. 306, The Grown Kitchen, Ratan Phoolwa Road,
+            Sant Ram Road, Asola Extention, Fatehpur Beri, New Delhi, Delhi 110074</p>
+          <p class="mb-1"><i class="bi bi-envelope-fill me-2"></i> <a href="mailto:info@saltcatering.net"
+              class="text-light text-decoration-none">info@thegrownkitchen.com</a></p>
+          <p class="mb-3"><i class="bi bi-telephone-fill me-2"></i> +91-89202 03942 | +91- 8130443053 </p>
+
+          <!-- Social Icons -->
+          <div class="d-flex gap-3">
+            <a href="https://www.facebook.com/people/The-Grown-Kitchen/61579267481612/#" class="social-link"><i
+                class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/thegrownkitchen/" class="social-link"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.youtube.com/@TheGrownKitchen" class="social-link"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Right Column: Image -->
+        <div class="col-lg-6 text-center">
+          <img src="assets/image/card-images/footertgk.webp" alt="Cooking Image" class="img-fluid rounded shadow-lg">
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom text-center mt-4 pt-3 border-top border-secondary">
+        <p class="mb-0 small">&copy; 2025 The Grown Kitchen All Rights Reserved. Degin By Yours IT Services</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom CSS -->
+
+
+
+
+  <!-- Floating Contact Button -->
+  <a href="contact.html" class="contact-btn">
+    <i class="bi bi-chat-left-text"></i> Contact Us
+  </a>
+
+
+
+
+
+  <script>
+    document.querySelectorAll('.video-thumb').forEach(thumb => {
+      thumb.addEventListener('click', function () {
+        const videoUrl = this.getAttribute('data-video');
+        const modal = document.getElementById('video-modal');
+        const videoPlayer = document.getElementById('modal-video');
+
+        videoPlayer.src = videoUrl;
+        modal.style.display = 'flex';
+      });
+    });
+
+    document.querySelector('.close-btn').addEventListener('click', () => {
+      const modal = document.getElementById('video-modal');
+      const videoPlayer = document.getElementById('modal-video');
+
+      modal.style.display = 'none';
+      videoPlayer.pause();
+      videoPlayer.src = '';
+    });
+
+    window.addEventListener('click', (e) => {
+      const modal = document.getElementById('video-modal');
+      if (e.target === modal) {
+        modal.style.display = 'none';
+        const videoPlayer = document.getElementById('modal-video');
+        videoPlayer.pause();
+        videoPlayer.src = '';
+      }
+    });
+
+  </script>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Icons (Optional, if using Bootstrap Icons) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</body>
+
+</html>

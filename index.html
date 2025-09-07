@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Grown Kitchen </title>
+  <link rel="shortcut icon" href="assets/image/logo/logo4.png" type="image/x-icon">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+</head>
+
+<style>
+  /* Hero Banner Styling */
+  .hero-banner {
+    position: relative;
+  }
+
+  .carousel-item img {
+    height: 100vh;
+    object-fit: cover;
+  }
+
+  .hero-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #fff;
+    max-width: 90%;
+    padding: 20px;
+  }
+
+  .hero-content h1 {
+    font-size: 3rem;
+    font-weight: 700;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+  }
+
+  .hero-content p {
+    font-size: 1.2rem;
+    margin: 15px 0;
+    text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+  }
+
+  .hero-content .btn {
+    padding: 12px 28px;
+    font-size: 1.1rem;
+    border-radius: 30px;
+    background: #ffb347;
+    color: #fff;
+    font-weight: 600;
+    transition: 0.3s ease;
+  }
+
+  .hero-content .btn:hover {
+    background: ffb347;
+    transform: scale(1.05);
+  }
+
+  /* Mobile Responsive */
+  @media (max-width: 768px) {
+    .carousel-item img {
+      height: 70vh;
+    }
+
+    .hero-content h1 {
+      font-size: 2rem;
+    }
+
+    .hero-content p {
+      font-size: 1rem;
+    }
+
+    .hero-content .btn {
+      font-size: 1rem;
+      padding: 10px 22px;
+    }
+  }
+
+  /* Mobile Responsive */
+  @media (max-width: 768px) {
+    .carousel-item img {
+      height: 70vh;
+    }
+
+    .hero-content h1 {
+      font-size: 2rem;
+    }
+
+    .hero-content p {
+      font-size: 1rem;
+    }
+
+    .hero-content .btn {
+      font-size: 1rem;
+      padding: 10px 22px;
+    }
+
+    .hero-content {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      text-align: center;
+      color: #fff;
+      width: 350px !important;
+      padding: 20px;
+    }
+  }
+</style>
+
+<body>
+
+  <!-- Navbar -->
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-dark">
+    <div class="container">
+      <!-- Logo -->
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+        <img src="assets/image/logo/logo4.png" alt="TGK Logo">
+        <!-- <span class="brand-text">TGK</span> -->
+      </a>
+
+      <!-- Toggler -->
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav Links -->
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <!-- <li class="nav-item"><a class="nav-link" href="venue.html">Our Venue</a></li> -->
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+          <!-- Social Icons -->
+          <li class="nav-item d-flex ms-lg-3 gap-2">
+            <a class="btn btn-outline-light btn-sm rounded-circle d-flex align-items-center justify-content-center"
+              href="https://www.facebook.com/people/The-Grown-Kitchen/61579267481612/#">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a class="btn btn-outline-light btn-sm rounded-circle d-flex align-items-center justify-content-center"
+              href="https://www.instagram.com/thegrownkitchen/">
+              <i class="bi bi-instagram"></i>
+            </a>
+
+            <a class="btn btn-outline-light btn-sm rounded-circle d-flex align-items-center justify-content-center"
+              href="https://www.youtube.com/@TheGrownKitchen">
+              <i class="bi bi-youtube"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Custom CSS -->
+  <style>
+    /* Base navbar */
+    .navbar {
+      padding: 0.8rem 0;
+      background: transparent;
+      transition: background 0.4s ease, box-shadow 0.3s ease;
+    }
+
+    /* Navbar on scroll */
+    .navbar.scrolled {
+      background: #111 !important;
+      box-shadow: 0 2px 8px rgba(203, 166, 2, 0.3);
+    }
+
+    /* Brand text */
+    .brand-text {
+      font-size: 1.2rem;
+      letter-spacing: 1px;
+    }
+
+    /* Nav links */
+    .navbar-nav .nav-link {
+      color: #fff !important;
+      font-weight: 400;
+      padding: 0.5rem 1rem;
+      border-radius: 25px;
+      transition: all 0.3s ease;
+    }
+
+    .navbar-nav .nav-link:hover,
+    .navbar-nav .nav-link.active {
+      background: #fff;
+      color: #111 !important;
+    }
+
+    /* Social buttons */
+    .navbar .btn {
+      width: 35px;
+      height: 35px;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+    }
+
+    .navbar .btn:hover {
+      background: #fff;
+      color: #111;
+      border-color: #fff;
+      transform: scale(1.1);
+    }
+  </style>
+
+  <!-- Scroll Script -->
+  <script>
+    window.addEventListener("scroll", function () {
+      const navbar = document.querySelector(".navbar");
+      navbar.classList.toggle("scrolled", window.scrollY > 50);
+    });
+  </script>
+
+
+  <!-- Banner Section -->
+  <section class="hero-banner">
+    <div id="carouselExampleIndicators" class="carousel slide" data-bs-ride="carousel">
+
+      <!-- Indicators -->
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="0" class="active"
+          aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="1"
+          aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#carouselExampleIndicators" data-bs-slide-to="2"
+          aria-label="Slide 3"></button>
+      </div>
+
+      <!-- Carousel Items -->
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="assets/image/card-images/tgkb2.jpg" class="d-block w-100 img-fluid" alt="banner image">
+        </div>
+        <div class="carousel-item">
+          <img src="assets/image/card-images/tgkb.jpg" class="d-block w-100 img-fluid" alt="banner image">
+        </div>
+        <div class="carousel-item">
+          <img src="assets/image/card-images/tgkb3.jpg" class="d-block w-100 img-fluid" alt="banner image">
+        </div>
+      </div>
+
+      <!-- Controls -->
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleIndicators"
+        data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+
+      <!-- Overlay Content -->
+      <div class="hero-content">
+        <h1>Welcome to The Grown Kitchen</h1>
+        <p>Delicious, healthy meals crafted with love. Taste the difference today!</p>
+        <a href="learnmore.html" class="btn">Learn More</a>
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- Contact Info Section -->
+  <section class="info-section-dark py-5">
+    <div class="container">
+      <div class="row g-4">
+
+        <!-- Locate Us -->
+        <div class="col-md-4 col-sm-6">
+          <div class="info-card-dark d-flex align-items-center">
+            <div class="icon-box-dark">
+              <i class="bi bi-geo-alt-fill"></i>
+            </div>
+            <div class="info-text-dark">
+              <h4>Locate Us</h4>
+              <p>House No. 306, The Grown Kitchen, Ratan Phoolwa Road,</p>
+              <!-- <p>1st Floor, Omaxe Mall,<br> Near Pari Chowk,<br> Greater Noida, 201308 U.P</p> -->
+            </div>
+          </div>
+        </div>
+
+        <!-- Open Hours -->
+        <div class="col-md-4 col-sm-6">
+          <div class="info-card-dark d-flex align-items-center">
+            <div class="icon-box-dark">
+              <i class="bi bi-clock-fill"></i>
+            </div>
+            <div class="info-text-dark">
+              <h4>Open Hours</h4>
+              <p>Mon – Sun<br>09:00 PM – 09:00 AM</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Reservation -->
+        <div class="col-md-4 col-sm-6">
+          <div class="info-card-dark d-flex align-items-center">
+            <div class="icon-box-dark">
+              <i class="bi bi-telephone-fill"></i>
+            </div>
+            <div class="info-text-dark">
+              <h4>Reservation</h4>
+              <p><a href="tel:+91">+91 89202 03942 </a><br>
+                <a href="mailto:@gmail.com">thegrownkitchen@gmail.com</a>
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Custom CSS for Dark Theme -->
+  <style>
+    .info-section-dark {
+      background: #0f0f0f;
+      padding: 60px 0;
+    }
+
+    .info-card-dark {
+      background: #1b1b1b;
+      border-radius: 12px;
+      padding: 20px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.6);
+      transition: all 0.3s ease;
+      height: 100%;
+    }
+
+    .info-card-dark:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.8);
+    }
+
+    .icon-box-dark {
+      min-width: 65px;
+      height: 65px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #ffb347, #ffcc33);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #111;
+      font-size: 1.5rem;
+      margin-right: 15px;
+      box-shadow: 0 4px 12px rgba(255, 193, 7, 0.5);
+    }
+
+    .info-text-dark h4 {
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: #fff;
+    }
+
+    .info-text-dark p {
+      margin: 0;
+      font-size: 0.9rem;
+      color: #ccc;
+      line-height: 1.5;
+    }
+
+    .info-text-dark a {
+      color: #ffcc33;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    .info-text-dark a:hover {
+      color: #ffb347;
+    }
+  </style>
+
+
+
+  <section class="hero-text-section">
+    <h1>The Grown Kitchen</h1>
+    <h4>TGK All-Inclusive Event Catering Services</h4>
+    <p>
+      Where culinary artistry meets global inspiration, we bring
+      passion, precision, and perfection to every plate. From intimate
+      gatherings to grand celebrations, our premium catering
+      transforms events into unforgettable gourmet journeysfeaturing the finest international cuisines, crafted to
+      impress.
+    </p>
+  </section>
+
+
+  <section class="hero-text-section">
+    <h1>5 Decades of Culinary Excellence</h1>
+    <h4 class="">TGK – The Passion Statement</h4>
+    <p>
+      The Grown Kitchen (TGK) carries forward a legacy of three generations in the food industry,
+      beginning with the iconic brand “Halls,” famous for its ketchup and tinned fruits that became
+      staples in households across the country.
+    </p>
+    <p>
+      As celebrations and events flourished in banquet halls and farmhouses, TGK established itself
+      as a pioneer in the catering and events space, creating landmark brands such as Utsav and
+      Utsav Greens—synonymous with memorable occasions and grand hospitality.
+    </p>
+    <p>
+      Over the years, TGK expanded into diverse culinary ventures, including restaurants and
+      boutique hospitality projects, while continuously redefining food experiences. Building on
+      this heritage, TGK introduced <strong>Saltt</strong>—a gourmet catering company delivering
+      world-class, multi-cuisine menus for weddings, corporate gatherings, and special events
+      across North India.
+    </p>
+    <p>
+      Today, TGK has become a name that resonates with innovation and indulgence. Alongside
+      premium catering, <strong>TGK specializes in international desserts</strong>—crafting
+      decadent creations that bring global flavors to every celebration. From intimate gatherings
+      to large-scale events, TGK blends tradition with modern flair, ensuring unforgettable
+      culinary experiences.
+    </p>
+
+
+  </section>
+
+
+
+
+  <section class="about-section">
+    <div class="container-fluid">
+      <div class="row g-0">
+        <!-- Image Column -->
+        <div class="col-lg-6">
+          <img src="assets/image/menu/tgkabout1.jpg" alt="Table setup" class="about-image w-100 h-100"
+            style="border-top-right-radius: 290px; border: 5px white;">
+        </div>
+
+        <!-- Text Column -->
+        <div class="col-lg-6 d-flex align-items-center">
+          <div class="about-text px-5 py-4">
+            <h2>About Us</h2>
+            <h5>It’s Fine Dining We Suggest</h5>
+            <p>
+              We are proud to introduce The Grown Kitchen, a culinary powerhouse led by Pradeep Negi and his
+              expert team. As pioneers in luxury outdoor catering, we bring a world of authentic, premium, and
+              internationally inspired cuisines to your table. Every dish is a masterpiece, meticulously curated by
+              our renowned chefs to deliver an extraordinary gastronomic experience.
+            </p>
+            <div class="about-buttons">
+              <a href="assets/image/gallery/TGK.pdf" class="btn btn-light">Know More</a>
+              <a href="assets/image/gallery/_Presentation of TGk (1).pdf" class="btn btn-outline-light">Company
+                Profile</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+
+
+
+
+
+
+
+
+  <section class="menu-section">
+    <h2>Our Menu Options</h2>
+    <p class="quote">
+      “You bring the guests - We'll do the rest.” Salt Catering defines “Class”, when it comes to the matter of display.
+      You don't need a ton of fancy food to make a good impression; the presentation can transform the simplest fare
+      into a meal
+      worth remembering for all the right reasons.
+    </p>
+
+    <div class="menu-grid" style="text-align: center;">
+      <div class="menu-item" style="background-image: url('assets/image/card-images/tgkmg1.jpg');">
+        <div class="overlay">
+          <h3>Pisa</h3>
+          <button> <a href="menu.html" class="btn">See Menu</a></button>
+        </div>
+      </div>
+
+      <div class="menu-item" style="background-image: url('assets/image/card-images/tgkmg2.jpg');">
+        <div class="overlay">
+          <h3>Pasta</h3>
+          <button> <a href="menu.html" class="btn">See Menu</a></button>
+        </div>
+      </div>
+
+      <div class="menu-item" style="background-image: url('assets/image/card-images/tgkmg3.jpg');">
+        <div class="overlay">
+          <h3>Sundried Tomato & Mushroom ravioli</h3>
+          <button> <a href="menu.html" class="btn">See Menu</a></button>
+        </div>
+      </div>
+
+      <div class="menu-item" style="background-image: url('assets/image/card-images/tgkmg4.jpg');">
+        <div class="overlay">
+          <h3>Asparagus & Broccoli Risotto</h3>
+          <button> <a href="menu.html" class="btn">See Menu</a></button>
+        </div>
+      </div>
+
+      <div class="menu-item" style="background-image: url('assets/image/card-images/tgkmg5.jpg');">
+        <div class="overlay">
+          <h3>Sushi</h3>
+          <button> <a href="menu.html" class="btn">See Menu</a></button>
+        </div>
+      </div>
+
+      <div class="menu-item" style="background-image: url('assets/image/card-images/tgkmg6.jpg');">
+        <div class="overlay">
+          <h3>Tacos Bar</h3>
+          <button> <a href="menu.html" class="btn">See Menu</a></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="team-section">
+    <h2>Meet Our TGK Team</h2>
+    <p class="subtext">The passionate minds behind our success</p>
+
+    <div class="team-grid">
+      <!-- Member 1 -->
+      <div class="team-member">
+        <img src="assets/image/gallery/team1.jpg" alt="Team Member 1">
+        <h3>Mr. Pradeep Nedi</h3>
+        <p>Founder</p>
+      </div>
+
+      <!-- Member 2 -->
+      <div class="team-member">
+        <img src="assets/image/gallery/team-2.jpg" alt="Team Member 2">
+        <h3>Mr. Naryan Chand</h3>
+        <p>Excutive Chef</p>
+      </div>
+
+      <!-- Member 3 -->
+      <div class="team-member">
+        <img src="assets/image/gallery/team3.jpg" alt="Team Member 3">
+        <h3>Jiya</h3>
+        <p>Excutive Drictor</p>
+      </div>
+
+      <!-- Member 4 -->
+      <!-- <div class="team-member">
+        <img src="https://via.placeholder.com/300x250" alt="Team Member 4">
+        <h3>Sara Khan</h3>
+        <p>Event Manager</p>
+      </div> -->
+    </div>
+  </section>
+
+
+  <!-- Video Modal -->
+  <div id="video-modal" class="modal">
+    <div class="modal-content">
+      <span class="close-btn">&times;</span>
+      <video id="modal-video" controls autoplay></video>
+    </div>
+  </div>
+
+
+
+
+
+
+  <section class="testimonials-section">
+
+    <div class="gallery-haed">
+      <h2>Our Gallery</h2>
+      <p class="subtext">Gratitude & Love expressed by our clients in words, visuals and emotions!</p>
+
+    </div>
+
+
+    <div class="sc-wrapper">
+      <!-- Column 1: Text Content -->
+
+
+
+
+      <!-- Column 2: Video -->
+      <div class="sc-column sc-media">
+        <img src="assets/image/gallery/1.png" alt="">
+        <div class="sc-overlay">Lord Ganesha Arrival at the Venue</div>
+      </div>
+      <div class="sc-column sc-media">
+        <img src="assets/image/gallery/2.png" alt="">
+        <div class="sc-overlay">Lord Ganesh</div>
+      </div>
+
+      <!-- Column 3: Image -->
+      <div class="sc-column sc-media">
+        <img src="assets/image/gallery/3.png" alt="">
+        <div class="sc-overlay">Beautiful Floral Wedding Setup</div>
+      </div>
+      <div class="sc-column sc-media">
+        <img src="assets/image/gallery/4.png" alt="">
+        <div class="sc-overlay">Gua Bao</div>
+      </div>
+      <div class="sc-column sc-media">
+        <img src="assets/image/gallery/5.png" alt="">
+        <div class="sc-overlay">Sushi Rolls (Makizushi)</div>
+      </div>
+      <div class="sc-column sc-media">
+        <img src="assets/image/gallery/6.png" alt="">
+        <div class="sc-overlay">Breakfast Tacos</div>
+      </div>
+      <div class="sc-column sc-media">
+        <img src="assets/image/gallery/7.png" alt="">
+        <div class="sc-overlay"> Gourmet Shrimp Salad with parmesan Tuile Cones</div>
+      </div>
+      <div class="sc-column sc-media">
+        <img src="assets/image/gallery/8.png" alt="">
+        <div class="sc-overlay">Mediterranean-Style Stuffed Sweet potato</div>
+      </div>
+      <div class="sc-column sc-media">
+        <img src="assets/image/gallery/9.png" alt="">
+        <div class="sc-overlay">Fruit or vegetable Compote</div>
+      </div>
+      <div class="sc-column sc-media">
+        <img src="assets/image/gallery/10.png" alt="">
+        <div class="sc-overlay">Toast with Avocado Smash</div>
+      </div>
+      <div class="sc-column sc-media">
+        <img src="assets/image/gallery/11.png" alt="">
+        <div class="sc-overlay">Sauteed Vegetables</div>
+      </div>
+      <div class="sc-column sc-media">
+        <img src="assets/image/gallery/12.png" alt="">
+        <div class="sc-overlay">Individual Pastries or Cakes</div>
+      </div>
+
+    </div>
+
+  </section>
+
+
+
+  <!-- Footer Section -->
+  <footer class="sc-footer text-light pt-5">
+    <div class="container">
+      <div class="row gy-4 align-items-center">
+
+        <!-- Left Column: Contact Info -->
+        <div class="col-lg-6">
+          <h2 class="fw-bold mb-3">Contact Us</h2>
+          <p class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i> House No. 306, The Grown Kitchen, Ratan Phoolwa Road,
+            Sant Ram Road, Asola Extention, Fatehpur Beri, New Delhi, Delhi 110074</p>
+          <p class="mb-1"><i class="bi bi-envelope-fill me-2"></i> <a href="mailto:info@saltcatering.net"
+              class="text-light text-decoration-none">info@thegrownkitchen.com</a></p>
+          <p class="mb-3"><i class="bi bi-telephone-fill me-2"></i> +91-89202 03942 | +91- 8130443053 </p>
+
+          <!-- Social Icons -->
+          <div class="d-flex gap-3">
+            <a href="https://www.facebook.com/people/The-Grown-Kitchen/61579267481612/#" class="social-link"><i
+                class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/thegrownkitchen/" class="social-link"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.youtube.com/@TheGrownKitchen" class="social-link"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Right Column: Image -->
+        <div class="col-lg-6 text-center">
+          <img src="assets/image/card-images/footertgk.webp" alt="Cooking Image" class="img-fluid rounded shadow-lg">
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom text-center mt-4 pt-3 border-top border-secondary">
+        <p class="mb-0 small">&copy; 2025 The Grown Kitchen All Rights Reserved. Degin By Yours IT Services</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom CSS -->
+
+
+  <!-- Floating Contact Button -->
+  <a href="contact.html" class="contact-btn">
+    <i class="bi bi-chat-left-text"></i> Contact Us
+  </a>
+
+
+
+
+
+  <script>
+    document.querySelectorAll('.video-thumb').forEach(thumb => {
+      thumb.addEventListener('click', function () {
+        const videoUrl = this.getAttribute('data-video');
+        const modal = document.getElementById('video-modal');
+        const videoPlayer = document.getElementById('modal-video');
+
+        videoPlayer.src = videoUrl;
+        modal.style.display = 'flex';
+      });
+    });
+
+    document.querySelector('.close-btn').addEventListener('click', () => {
+      const modal = document.getElementById('video-modal');
+      const videoPlayer = document.getElementById('modal-video');
+
+      modal.style.display = 'none';
+      videoPlayer.pause();
+      videoPlayer.src = '';
+    });
+
+    window.addEventListener('click', (e) => {
+      const modal = document.getElementById('video-modal');
+      if (e.target === modal) {
+        modal.style.display = 'none';
+        const videoPlayer = document.getElementById('modal-video');
+        videoPlayer.pause();
+        videoPlayer.src = '';
+      }
+    });
+
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Icons (Optional, if using Bootstrap Icons) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</body>
+
+</html>

@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Grown Kitchen </title>
+<link rel="shortcut icon" href="assets/image/logo/logo4.png" type="image/x-icon">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  
+</head>
+<body>
+
+  <!-- Navbar -->
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg fixed-top navbar-dark">
+  <div class="container">
+    <!-- Logo -->
+    <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+        <img src="assets/image/logo/logo4.png" alt="TGK Logo">
+    </a>
+
+    <!-- Toggler -->
+    <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <!-- Nav Links -->
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav align-items-lg-center gap-lg-2">
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+        <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li> 
+        <!-- <li class="nav-item"><a class="nav-link" href="venue.html">Our Venue</a></li> -->
+        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+        <!-- Social Icons -->
+        <li class="nav-item d-flex ms-lg-3 gap-2">
+             <a class="btn btn-outline-light btn-sm rounded-circle d-flex align-items-center justify-content-center"
+              href="https://www.facebook.com/people/The-Grown-Kitchen/61579267481612/#">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a class="btn btn-outline-light btn-sm rounded-circle d-flex align-items-center justify-content-center"
+              href="https://www.instagram.com/thegrownkitchen/">
+              <i class="bi bi-instagram"></i>
+            </a>
+
+               <a class="btn btn-outline-light btn-sm rounded-circle d-flex align-items-center justify-content-center"
+              href="https://www.youtube.com/@TheGrownKitchen">
+              <i class="bi bi-youtube"></i>
+            </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!-- Custom CSS -->
+<style>
+  /* Base navbar */
+  .navbar {
+    padding: 0.8rem 0;
+    background: transparent;
+    transition: background 0.4s ease, box-shadow 0.3s ease;
+  }
+  /* Navbar on scroll */
+  .navbar.scrolled {
+    background: #111 !important;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+  }
+  /* Brand text */
+  .brand-text {
+    font-size: 1.2rem;
+    letter-spacing: 1px;
+  }
+  /* Nav links */
+  .navbar-nav .nav-link {
+    color: #fff !important;
+    font-weight: 500;
+    padding: 0.5rem 1rem;
+    border-radius: 25px;
+    transition: all 0.3s ease;
+  }
+  .navbar-nav .nav-link:hover,
+  .navbar-nav .nav-link.active {
+    background: #fff;
+    color: #111 !important;
+  }
+  /* Social buttons */
+  .navbar .btn {
+    width: 35px;
+    height: 35px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+  }
+  .navbar .btn:hover {
+    background: #fff;
+    color: #111;
+    border-color: #fff;
+    transform: scale(1.1);
+  }
+</style>
+
+<!-- Scroll Script -->
+<script>
+  window.addEventListener("scroll", function() {
+    const navbar = document.querySelector(".navbar");
+    navbar.classList.toggle("scrolled", window.scrollY > 50);
+  });
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Menu Section -->
+<section class="menu-section py-5">
+  <div class="container">
+    <!-- Heading -->
+    <div class="text-center mt-5 pt-4 mb-5">
+      <h2 class="fw-bold" style="color:#8b5e3c;">Our Menu</h2>
+      <p class="fst-italic  head-menu">Pass Around Appetizers</p>
+    </div>
+
+    <!-- Menu Grid -->
+    <div class="row g-4 justify-content-center">
+
+      <!-- Item 1 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/tgkmenu-1.jpg" alt="Indian Progressive Appetizers">
+          </div>
+          <h3>Crispy Calamari Rings</h3>
+          <p>Crispy Calamari rings are tender squid rings</p>
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/tgkmenu-2.jpg" alt="International Appetizers">
+          </div>
+          <h3>Tacos Bar</h3>
+          <p>A tacos bar offers a delightful experience</p>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/tgkmenu-3.jpg" alt="Indian Starters">
+          </div>
+          <h3>Avacado Toast</h3>
+          <p>Avacado Toast is a simple yet satifying dish</p>
+        </div>
+      </div>
+
+         <!-- Item 4 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/tgkmenu-4.jpg" alt="Indian Starters">
+          </div>
+          <h3>Spinach Feta Pinwheel</h3>
+          <p>Spinach Feta Pinwhees are delightful savory</p>
+        </div>
+      </div>
+
+         <!-- Item 5 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/tgkmenu-5.jpg" alt="Indian Starters">
+          </div>
+          <h3>Grilled Zucchini Rool with herbed Cheese</h3>
+          <p>Feature thinly sliced zucchini grilled until tender</p>
+        </div>
+      </div>
+
+   <!-- Item 6 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/tgkmenu-6.jpg" alt="Indian Starters">
+          </div>
+          <h3>Baked Broccoli Chesse balls</h3>
+          <p>Golden brown bites with a soft, cheesy broccoli filling</p>
+        </div>
+      </div>
+
+
+    </div>
+  </div>
+</section>
+<!-- -->
+<section class="menu-section py-5">
+  <div class="container">
+    <!-- Heading -->
+    <div class="text-center mb-5"> 
+      <p class="fst-italic  head-menu ">Pre-Dining Area</p>
+    </div>
+
+    <!-- Menu Grid -->
+    <div class="row g-4 justify-content-center">
+
+      <!-- Item 1 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/4.avif" alt="Indian Progressive Appetizers">
+          </div>
+          <h3>Dim Sum Station</h3>
+          <p> Offers a delightful array of bite-sized</p>
+          
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/5.avif" alt="International Appetizers">
+          </div>
+          <h3>Sushi Station</h3>
+          <p>Handcrafted Sushi rolls, sashimi and nigiri</p>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/6.avif" alt="Indian Starters">
+          </div>
+          <h3>Pizza</h3>
+          <p>A round flattend dough base topped with tomato sauce</p>
+        </div>
+      </div>
+      <!-- <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/6.avif" alt="Indian Starters">
+          </div>
+          <h3>Pizza Station</h3>
+          <p>A fusion of global delicacies</p>
+        </div>
+      </div> -->
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/7.avif" alt="Indian Starters">
+          </div>
+          <h3>Cheese Station</h3>
+          <p>offerings a sophisticated tasting experience</p>
+        </div>
+      </div>
+      <!-- <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/8.avif" alt="Indian Starters">
+          </div>
+          <h3>Tex Mex Food Truck</h3>
+          <p>A fusion of global delicacies</p>
+        </div>
+      </div> -->
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/9.avif" alt="Indian Starters">
+          </div>
+          <h3>Spanish Tapas & Pintxos</h3>
+          <p>Flavorful dishes nd sampling a variety of tastes</p>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/tgkmenu7.jpg" alt="Indian Starters">
+          </div>
+          <h3>Showrma</h3>
+          <p>A popular middle eastern dish featuring thinkly sliced meat</p>
+        </div>
+      </div> 
+    </div>
+  </div>
+</section>
+<!-- -->
+<section class="menu-section py-5">
+  <div class="container">
+    <!-- Heading -->
+    <div class="text-center  "> 
+      <p class="fst-italic  head-menu ">Lebanese Dish</p>
+    </div>
+
+    <!-- Menu Grid -->
+    <div class="row g-4 justify-content-center">
+
+      <!-- Item 1 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/tgkdish-1.jpg" alt="Indian Progressive Appetizers">
+          </div>
+          <h3>Lemon basil Ricotta Roasted Yamato</h3>
+          <p>Yamato features Roasted yamato squash </p>
+          
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/tgkdish-2.jpg" alt="International Appetizers">
+          </div>
+          <h3>Whipped Goat Cheese</h3>
+          <p>Oferring a light nd airy texture with the distinct</p>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/tgkdish-3.jpg" alt="Indian Starters">
+          </div>
+          <h3>Zucchini With Yogurt Salt Sweet</h3>
+          <p>A unique Dish that combines the freshness</p>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/tgkdish-4.jpg" alt="Indian Starters">
+          </div>
+          <h3>Falafel Pan Fried Baked</h3>
+          <p>Ground chickpeas or fava beans, typically seasoned</p>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/15.avif" alt="Indian Starters">
+          </div>
+          <h3>Bombay ki Chaat</h3>
+          <p>Offering a burst of tangy, sweet, nd spicy flavors</p>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/16.avif" alt="Indian Starters">
+          </div>
+          <h3>South ki Chaat</h3>
+          <p>Incorporating regional ingredients nd preparations </p>
+        </div>
+      </div> 
+    </div>
+  </div>
+</section>
+<!-- -->
+<section class="menu-section py-5">
+  <div class="container">
+    <!-- Heading -->
+    <div class="text-center  "> 
+      <p class="fst-italic  head-menu ">Salad Bar</p>
+    </div>
+
+    <!-- Menu Grid -->
+    <div class="row g-4 justify-content-center">
+
+      <!-- Item 1 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/17.avif" alt="Indian Progressive Appetizers">
+          </div>
+          <h3>Mediterranean Platter</h3>
+          <p>Authentic Indian flavors to begin your feast</p>
+          
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/18.avif" alt="International Appetizers">
+          </div>
+          <h3>Green Salad</h3>
+          <p>Authentic Indian flavors to begin your feast</p>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/19.avif" alt="Indian Starters">
+          </div>
+          <h3>Exotic Vegetables</h3>
+          <p>Authentic Indian flavors to begin your feast</p>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/20.avif" alt="Indian Starters">
+          </div>
+          <h3>Dressings</h3>
+          <p>Authentic Indian flavors to begin your feast</p>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/21.avif" alt="Indian Starters">
+          </div>
+          <h3>Sprouts & Microgreens</h3>
+          <p>Authentic Indian flavors to begin your feast</p>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/22.avif" alt="Indian Starters">
+          </div>
+          <h3>Preserved Vegetables</h3>
+          <p>Authentic Indian flavors to begin your feast</p>
+        </div>
+      </div> 
+    </div>
+  </div>
+</section>
+<!-- -->
+<section class="menu-section py-5">
+  <div class="container">
+    <!-- Heading -->
+    <div class="text-center  "> 
+      <p class="fst-italic  head-menu " style="font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;">Authentic Chinese Food at TGK</p>
+      <p>
+
+Step into a world of bold flavors and mouth-watering aromas with our signature Chinese dishes.
+From sizzling starters to hearty main courses, every bite is made with love, freshness, and the true essence of China.</p>
+
+    </div>
+
+    <!-- Menu Grid -->
+    <div class="row g-4 justify-content-center">
+
+      <!-- Item 1 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/tgkch1.jpg" alt="Indian Progressive Appetizers">
+          </div>
+          <h3>Dumplings</h3>
+          <p>Authentic Indian flavors to begin your feast</p>
+          
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/tgkch2.jpg" alt="International Appetizers">
+          </div>
+          <h3>Mapo Tuft</h3>
+          <p>Authentic Indian flavors to begin your feast</p>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/tgkch4.jpg" alt="Indian Starters">
+          </div>
+          <h3>Wonton Soup</h3>
+          <p>Authentic Indian flavors to begin your feast</p>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/tgkch3.jpg" alt="Indian Starters">
+          </div>
+          <h3>Dan Dan Noodles</h3>
+          <p>Authentic Indian flavors to begin your feast</p>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/tgkch5.jpg" alt="Indian Starters">
+          </div>
+          <h3>Chow Main</h3>
+          <p>Authentic Indian flavors to begin your feast</p>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/tgkch6.jpg" alt="Indian Starters">
+          </div>
+          <h3>Hot and Sour</h3>
+          <p>Authentic Indian flavors to begin your feast</p>
+        </div>
+      </div> 
+      <!-- <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/29.avif" alt="Indian Starters">
+          </div>
+          <h3>Lagan</h3>
+          <p>Authentic Indian flavors to begin your feast</p>
+        </div>
+      </div> 
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/30.avif" alt="Indian Starters">
+          </div>
+          <h3>Dum ka Khana</h3>
+          <p>Authentic Indian flavors to begin your feast</p>
+        </div>
+      </div> 
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/31.avif" alt="Indian Starters">
+          </div>
+          <h3>Ayurvedic Khana</h3>
+          <p>Authentic Indian flavors to begin your feast</p>
+        </div>
+      </div> 
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/32.avif" alt="Indian Starters">
+          </div>
+          <h3>European</h3>
+          <p>Authentic Indian flavors to begin your feast</p>
+        </div>
+      </div> 
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/33.avif" alt="Indian Starters">
+          </div>
+          <h3>Oriental</h3>
+          <p>Authentic Indian flavors to begin your feast</p>
+        </div>
+      </div> 
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/34.avif" alt="Indian Starters">
+          </div>
+          <h3>Progressive Indian</h3>
+          <p>Authentic Indian flavors to begin your feast</p>
+        </div>
+      </div>  -->
+     
+    </div>
+  </div>
+</section>
+<!-- -->
+<section class="menu-section py-5">
+  <div class="container">
+    <!-- Heading -->
+    <div class="text-center  "> 
+      <p class="fst-italic  head-menu ">Desserts Bar</p>
+    </div>
+
+    <!-- Menu Grid -->
+    <div class="row g-4 justify-content-center">
+
+      <!-- Item 1 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/menu1.jpg" alt="Indian Progressive Appetizers">
+          </div>
+          <h3>Dada barfi Solted Caramal tart</h3>
+          <p>A rich fusion tart layered with velvety salted</p>
+          
+        </div>
+      </div>
+
+      <!-- Item 2 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/menu2.jpg" alt="International Appetizers">
+          </div>
+          <h3>Deconstructed Harzelnut Parline</h3>
+          <p>Deconstructed Hazelnut parline a modern twist</p>
+        </div>
+      </div>
+
+      <!-- Item 3 -->
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/menu3.jpg" alt="Indian Starters">
+          </div>
+          <h3>Callasic Blueberry Cassata Cake</h3>
+          <p>Classic Blueberry cassata cake is a delightful</p>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/menu4.jpg" alt="Indian Starters">
+          </div>
+          <h3>Chocolate Capechino Cheese Cake</h3>
+          <p>Indulge in the rich and velverty taste</p>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/menu5.jpg" alt="Indian Starters">
+          </div>
+          <h3>Deconstructed Chocolate Marquiese tar</h3>
+          <p>Symphony of siky Chocolate Moussse, crisp</p>
+        </div>
+      </div>
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu/menu6.jpg" alt="Indian Starters">
+          </div>
+          <h3>Pinnet Butter dark Chocolate & Popcorm</h3>
+          <p>A Crunchy-Sweet Indulge buttery popcorm meet</p>
+        </div>
+      </div> 
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu2/7.avif" alt="Indian Starters">
+          </div>
+          <h3>Kadahi Doodh in Kulhad</h3>
+          <p>Authentic Indian flavors to begin your feast</p>
+        </div>
+      </div> 
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu2/8.avif" alt="Indian Starters">
+          </div>
+          <h3>Tawa Mithai Chaat</h3>
+          <p>Authentic Indian flavors to begin your feast</p>
+        </div>
+      </div> 
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu2/9.avif" alt="Indian Starters">
+          </div>
+          <h3>European Desserts</h3>
+          <p>Authentic Indian flavors to begin your feast</p>
+        </div>
+      </div> 
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu2/10.avif" alt="Indian Starters">
+          </div>
+          <h3>Fusion Desserts</h3>
+          <p>Authentic Indian flavors to begin your feast</p>
+        </div>
+      </div> 
+      <div class="col-md-4 col-sm-6">
+        <div class="menu-circle-card text-center">
+          <div class="circle-img">
+            <img src="assets/image/menu2/11..avif" alt="Indian Starters">
+          </div>
+          <h3>Alcohol based Desserts</h3>
+          <p>Authentic Indian flavors to begin your feast</p>
+        </div>
+      </div> 
+ 
+     
+    </div>
+  </div>
+</section>
+
+<!-- Custom CSS -->
+<style>
+  .menu-section {
+    background: #000; 
+  }
+  .menu-section .head-menu{
+    font-size: 28px;
+  }
+  .menu-circle-card {
+    padding: 20px;
+    /* background: #fff; */
+    border-radius: 20px;
+    border: 3px solid #fff;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  .menu-circle-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+  }
+  .circle-img {
+    width: 200px;
+    height: 200px;
+    margin: 0 auto 20px;
+    /* border-radius: 50%; */
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    transition: transform 0.4s ease;
+    border-radius: 20px;
+  }
+  .circle-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .menu-circle-card:hover .circle-img {
+    transform: scale(1.1);
+  }
+  .menu-circle-card h3 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #8b5e3c;
+    margin-bottom: 8px;
+  }
+  .menu-circle-card p {
+    font-size: 0.9rem;
+    color: #555;
+    margin: 0;
+  }
+</style>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Footer Section -->
+  <footer class="sc-footer text-light pt-5">
+    <div class="container">
+      <div class="row gy-4 align-items-center">
+
+        <!-- Left Column: Contact Info -->
+        <div class="col-lg-6">
+          <h2 class="fw-bold mb-3">Contact Us</h2>
+          <p class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i> House No. 306, The Grown Kitchen, Ratan Phoolwa Road, Sant Ram Road, Asola Extention, Fatehpur Beri, New Delhi, Delhi 110074</p>
+          <p class="mb-1"><i class="bi bi-envelope-fill me-2"></i> <a href="mailto:info@saltcatering.net"
+              class="text-light text-decoration-none">info@thegrownkitchen.com</a></p>
+          <p class="mb-3"><i class="bi bi-telephone-fill me-2"></i> +91-89202 03942 | +91- 8130443053 </p>
+
+          <!-- Social Icons -->
+          <div class="d-flex gap-3">
+         <a href="https://www.facebook.com/people/The-Grown-Kitchen/61579267481612/#" class="social-link"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/thegrownkitchen/" class="social-link"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.youtube.com/@TheGrownKitchen" class="social-link"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Right Column: Image -->
+        <div class="col-lg-6 text-center">
+          <img src="assets/image/card-images/footertgk.webp" alt="Cooking Image" class="img-fluid rounded shadow-lg">
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom text-center mt-4 pt-3 border-top border-secondary">
+        <p class="mb-0 small">&copy; 2025 The Grown Kitchen All Rights Reserved.  Degin By Yours IT Services</p>
+      </div>
+    </div>
+  </footer>
+
+<!-- Custom CSS -->
+ 
+
+  <!-- Floating Contact Button -->
+  <a href="#contact" class="contact-btn">
+    <i class="bi bi-chat-left-text"></i> Contact Us
+  </a>
+
+
+
+
+
+<script>
+  document.querySelectorAll('.video-thumb').forEach(thumb => {
+  thumb.addEventListener('click', function () {
+    const videoUrl = this.getAttribute('data-video');
+    const modal = document.getElementById('video-modal');
+    const videoPlayer = document.getElementById('modal-video');
+    
+    videoPlayer.src = videoUrl;
+    modal.style.display = 'flex';
+  });
+});
+
+document.querySelector('.close-btn').addEventListener('click', () => {
+  const modal = document.getElementById('video-modal');
+  const videoPlayer = document.getElementById('modal-video');
+
+  modal.style.display = 'none';
+  videoPlayer.pause();
+  videoPlayer.src = '';
+});
+
+window.addEventListener('click', (e) => {
+  const modal = document.getElementById('video-modal');
+  if (e.target === modal) {
+    modal.style.display = 'none';
+    const videoPlayer = document.getElementById('modal-video');
+    videoPlayer.pause();
+    videoPlayer.src = '';
+  }
+});
+
+</script>
+<script>
+  window.addEventListener("scroll", function() {
+    const navbar = document.querySelector(".navbar");
+    navbar.classList.toggle("scrolled", window.scrollY > 50);
+  });
+</script>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+  <!-- Icons (Optional, if using Bootstrap Icons) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</body>
+</html>

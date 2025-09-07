@@ -1,0 +1,848 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Grown Kitchen </title>
+  <link rel="shortcut icon" href="assets/image/logo/logo4.png" type="image/x-icon">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+</head>
+<style>
+  
+  /* CSS for TGK content */
+:root{
+  --bg: #050505;
+  --card: #fffdfb;
+  --muted: #6b7280;
+  --text: #f7f8fc;
+  --accent: #c2410c;    /* warm dessert accent (change to taste) */
+  --accent-2: #b45309;
+  --radius: 12px;
+  --maxw: 900px;
+  --gap: 18px;
+  --glass: rgba(255,255,255,0.6);
+  --shadow: 0 8px 24px rgba(15,23,42,0.08);
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI",
+               Roboto, "Helvetica Neue", Arial;
+}
+
+/* Outer card */
+/* .tgk-card{
+  background: black;
+  border-radius: var(--radius);
+  padding: 28px;
+  max-width: var(--maxw);
+  margin: 18px auto;
+  box-shadow: var(--shadow);
+  color: var(--text);
+  line-height: 1.6;
+  border: 1px solid rgba(15,23,42,0.04);
+} */
+
+/* Title */
+.tgk-title{
+  font-size: 1.15rem;
+  margin: 0 0 6px 0;
+  letter-spacing: -0.2px;
+  font-weight: 700;
+  color: var(--accent-2);
+}
+
+/* Lead short paragraph */
+.tgk-lead{
+  margin: 0 0 var(--gap) 0;
+  font-weight: 600;
+  color: var(--muted);
+  background: linear-gradient(90deg, rgba(196,65,12,0.06), transparent);
+  padding: 8px 12px;
+  border-radius: 8px;
+  display: inline-block;
+}
+
+/* Sections */
+.tgk-section{
+  margin-bottom: var(--gap);
+  padding: 8px 0;
+}
+
+/* Section title */
+.tgk-section-title{
+  margin: 0 0 8px 0;
+  font-size: 1rem;
+  font-weight: 700;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* Regular text within each section */
+.tgk-text{
+  margin: 0 0 8px 0;
+  color: grey;
+  font-size: 0.98rem;
+  white-space: pre-line; /* preserves line breaks if you paste text */
+}
+
+/* Small highlight note (the ✨ lines) */
+.tgk-note{
+  margin: 6px 0 0 0;
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--accent);
+}
+
+/* Divider */
+.tgk-divider{
+  border: none;
+  height: 1px;
+  background: linear-gradient(90deg, rgba(15,23,42,0.03), rgba(15,23,42,0.06), rgba(15,23,42,0.03));
+  margin: 12px 0;
+  border-radius: 2px;
+}
+
+/* "Why" area */
+.tgk-why-title{
+  margin: 0 0 6px 0;
+  font-size: 1rem;
+  color: #ffffff;
+}
+
+/* Responsive */
+@media (max-width: 700px){
+  .tgk-card{ padding: 18px; margin: 12px; }
+  .tgk-title{ font-size: 1rem; }
+  .tgk-section-title{ font-size: 0.98rem; }
+  .tgk-text{ font-size: 0.96rem; }
+}
+
+/* Utility (optional) */
+.tgk-small{ font-size: 0.85rem; color: var(--muted); }
+.tgk-center{ text-align: center; }
+
+</style>
+
+<body class="bg-dark text-light">
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg fixed-top navbar-dark">
+    <div class="container">
+      <!-- Logo -->
+      <a class="navbar-brand fw-bold d-flex align-items-center" href="index.html">
+        <img src="assets/image/logo/logo4.png" alt="TGK Logo">
+      </a>
+
+      <!-- Toggler -->
+      <button class="navbar-toggler border-0 shadow-none" type="button" data-bs-toggle="collapse"
+        data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav Links -->
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+        <ul class="navbar-nav align-items-lg-center gap-lg-2">
+          <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="menu.html">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <!-- <li class="nav-item"><a class="nav-link" href="venue.html">Our Venue</a></li> -->
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+
+          <!-- Social Icons -->
+          <li class="nav-item d-flex ms-lg-3 gap-2">
+            <a class="btn btn-outline-light btn-sm rounded-circle d-flex align-items-center justify-content-center"
+              href="https://www.facebook.com/people/The-Grown-Kitchen/61579267481612/#">
+              <i class="bi bi-facebook"></i>
+            </a>
+            <a class="btn btn-outline-light btn-sm rounded-circle d-flex align-items-center justify-content-center"
+              href="https://www.instagram.com/thegrownkitchen/">
+              <i class="bi bi-instagram"></i>
+            </a>
+
+               <a class="btn btn-outline-light btn-sm rounded-circle d-flex align-items-center justify-content-center"
+              href="https://www.youtube.com/@TheGrownKitchen">
+              <i class="bi bi-youtube"></i>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+  <!-- Custom CSS -->
+  <style>
+    /* Base navbar */
+    .navbar {
+      padding: 0.8rem 0;
+      background: transparent;
+      transition: background 0.4s ease, box-shadow 0.3s ease;
+    }
+
+    /* Navbar on scroll */
+    .navbar.scrolled {
+      background: #111 !important;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Brand text */
+    .brand-text {
+      font-size: 1.2rem;
+      letter-spacing: 1px;
+    }
+
+    /* Nav links */
+    .navbar-nav .nav-link {
+      color: #fff !important;
+      font-weight: 500;
+      padding: 0.5rem 1rem;
+      border-radius: 25px;
+      transition: all 0.3s ease;
+    }
+
+    .navbar-nav .nav-link:hover,
+    .navbar-nav .nav-link.active {
+      background: #fff;
+      color: #111 !important;
+    }
+
+    /* Social buttons */
+    .navbar .btn {
+      width: 35px;
+      height: 35px;
+      font-size: 1rem;
+      transition: all 0.3s ease;
+    }
+
+    .navbar .btn:hover {
+      background: #fff;
+      color: #111;
+      border-color: #fff;
+      transform: scale(1.1);
+    }
+  </style>
+
+  <!-- Scroll Script -->
+  <script>
+    window.addEventListener("scroll", function () {
+      const navbar = document.querySelector(".navbar");
+      navbar.classList.toggle("scrolled", window.scrollY > 50);
+    });
+  </script>
+
+
+
+
+
+  <div class="container ">
+    <div class="row">
+      <div class="col-md-12">
+        <div class="wel-head text-center my-5" data-aos="fade-down" data-aos-duration="1000" style="margin-top: 50px;">
+          <h3 style="color: white; margin-top: 130px;">
+            OUR SERVICES
+          </h3>
+
+
+        </div>
+      </div>
+      <div class="row">
+        <div class="col-md-6">
+          <div class="ser-img">
+            <img src="assets/image/card-images/gallery.jpeg" width="100%  img-fluid alt="">
+                    </div>
+                </div>
+                <div class=" col-md-6">
+            <div class="ser-text">
+              <!-- <h4>The Grown Kitchen (TGK) redefining Catering Excellence</h4> -->
+             <!-- HTML (wrap your existing content inside the article below) -->
+<article class="tgk-card">
+  <h4 class="tgk-title">The Grown Kitchen (TGK) redefining Catering Excellence</h4>
+
+  <p class="tgk-lead">TGK Signature Desserts – Where Tradition Meets Innovation</p>
+
+  <div class="tgk-section">
+    <h5 class="tgk-section-title">🇬🇧 English Desserts – Classic Comfort, Timeless Taste</h5>
+    <p class="tgk-text">
+      Trifle – A layered treat with sponge, fruit, custard, and cream, beautifully finished with nuts or cherries.<br>
+      Sticky Toffee Pudding – Moist sponge with dates, drizzled in rich toffee sauce, served warm with custard or ice cream.<br>
+      Eton Mess – A delightful mix of meringue, strawberries, and whipped cream – simple, yet irresistible.
+    </p>
+    <p class="tgk-note">✨ TGK specializes in turning these homely English traditions into premium, event-ready indulgences.</p>
+  </div>
+
+  <hr class="tgk-divider">
+
+  <div class="tgk-section">
+    <h5 class="tgk-section-title">🌎 Fusion Desserts – Creativity Beyond Borders</h5>
+    <p class="tgk-text">
+      Gulab Jamun Cheesecake – The richness of cheesecake infused with India’s favorite sweet, gulab jamun.<br>
+      Masala Chai Crème Brûlée – French finesse with Indian spices – caramelized sugar over chai-infused custard.<br>
+      Matcha Tiramisu – An Italian-Japanese twist with earthy matcha replacing coffee, layered with mascarpone cream.
+    </p>
+    <p class="tgk-note">✨ At TGK, fusion desserts are our hallmark – redefining how traditional and modern flavors can come together.</p>
+  </div>
+
+  <hr class="tgk-divider">
+
+  <div class="tgk-section">
+    <h5 class="tgk-section-title">🇺🇸 Western Desserts – Indulgence at Its Best</h5>
+    <p class="tgk-text">
+      Brownies – Fudgy, chocolaty squares that melt in your mouth, with options of nuts or choco chips.<br>
+      Cheesecake – Smooth, creamy, and topped with fruits, chocolate, or caramel – a worldwide favorite.<br>
+      Apple Pie – Golden flaky crust with spiced apple filling, served warm with vanilla ice cream.
+    </p>
+    <p class="tgk-note">✨ With TGK, Western classics are elevated into show-stopping desserts for every occasion.</p>
+  </div>
+
+  <hr class="tgk-divider">
+
+  <div class="tgk-why">
+    <h5 class="tgk-why-title">🌟 Why TGK for Desserts?</h5>
+    <p class="tgk-text">Because at The Grown Kitchen, desserts are not an afterthought – they are the final masterpiece. Whether it’s a wedding, corporate gala, or intimate gathering, our dessert menu ensures every event ends on a sweet, unforgettable note.</p>
+  </div>
+</article>
+
+
+              <div class="top-text">
+                <button class="btn2 px-3 py-1 br-2" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                  <span class="spn2">Enquiry </span>
+                </button>
+                <div class="modal fade " id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+                  aria-hidden="true">
+                  <div class="modal-dialog modal-dialog-centered">
+                    <div class="modal-content form-box-sec">
+                      <div class="modal-body">
+                        <form class="">
+                          <div class="blue-box text-center">
+                            <div class="modal-header ">
+                              <h5 class="modal-title" id="exampleModalLabel"></h5>
+                              <button type="button" class="btn-close bg-light" data-bs-dismiss="modal"
+                                aria-label="Close"></button>
+                            </div>
+                            <h4 class="modal-cont">Contact Us</h4>
+                            <p class="modal-para">DON'T HESITATE SEND A MESSAGE NOW!</p>
+                          </div>
+                          <div class="formBox">
+                            <div class="row">
+
+                              <input type="text" class="form-control" placeholder="Enter Your First Name" required>
+                              <input type="text" class="form-control" placeholder="Enter Your Email Address" required>
+                              <input type="text" class="form-control" placeholder="Enter Your Contact Number" required>
+                              <textarea placeholder="Write Your Messages Here...."></textarea>
+                              <input class="submit-01" type="submit" value="send">
+                            </div>
+                          </div>
+                      </div>
+                      </form>
+
+
+
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    </section>
+
+    <section class="services-section">
+      <div class="left-bg"><img src="images/background/bg-14.png" alt=""></div>
+      <div class="right-bg"><img src="images/background/bg-15.png" alt=""></div>
+      <div class="auto-container">
+        <div class="title-box centered" data-aos="fade-up">
+          <div class="subtitle"><span>who we are</span></div>
+          <div class="pattern-image"><img src="images/icons/separator.svg" alt=""></div>
+          <h3>An innovative Of TGK catering service offering a mouthwatering menu. Serving delectable dishes
+            <span class="theme_color">since 2022</span>, indulge in our seasonal offerings and savor the essence of
+            natural flavors.
+          </h3>
+        </div>
+        <div class="row clearfix">
+          <!-- Column 1 -->
+          <!-- <div class="s-col" data-aos="fade-right">
+          <div class="inner">
+            <div class="s-block">
+              <div class="inner">
+                <div class="icon-box"><img src="images/resource/s-icon-1.png" alt=""></div>
+                <h4>Corporate Events</h4>
+                <div class="text">Elevate your corporate events with professionalism and panache.</div>
+              </div>
+            </div>
+            <div class="s-block alternate">
+              <div class="inner">
+                <div class="icon-box"><img src="images/resource/s-icon-2.png" alt=""></div>
+                <h4>Destination Weddings</h4>
+                <div class="text">Transform your dream destination into a wedding wonderland.</div>
+              </div>
+            </div>
+          </div>
+        </div> -->
+          <!-- Column 2 -->
+          <!-- <div class="s-col" data-aos="fade-left">
+          <div class="inner">
+            <div class="s-block alternate">
+              <div class="inner">
+                <div class="icon-box"><img src="images/resource/s-icon-3.png" alt=""></div>
+                <h4>Outdoor Catering</h4>
+                <div class="text">Elevate your event with our exceptional outdoor catering, bringing gourmet cuisine to your chosen setting.</div>
+              </div>
+            </div>
+            <div class="s-block">
+              <div class="inner">
+                <div class="icon-box"><img src="images/resource/s-icon-4.png" alt=""></div>
+                <h4>Banquets Hall</h4>
+                <div class="text">Host your memorable events in our luxurious banquet halls, where elegance meets unparalleled service.</div>
+              </div>
+            </div>
+          </div>
+        </div> -->
+          <!-- Column 3 -->
+          <!-- <div class="image-col" data-aos="zoom-in">
+          <div class="inner">
+            <div class="image-box"><img src="images/background/bg (1).png" alt=""></div>
+          </div>
+        </div>
+      </div>
+    </div> -->
+    </section>
+
+    <!-- AOS Animation JS -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script>
+      AOS.init({
+        duration: 1200,
+        once: true
+      });
+    </script>
+
+
+
+
+
+
+    <section class="resto">
+      <div class="container">
+
+        <div class="col-md-12">
+          <div class="row">
+            <div class="col-md-4">
+              <div class="resto-box">
+                <div class="resto-img text-center">
+                  <img src="assets/image/card-images/restaurant-02.png" width="100%" alt="">
+                </div>
+
+                <div class="resto-text">
+                  <h2 class="text-center">Family Restaurant</h2>
+                  <p>Welcome to our charming restaurant, where culinary delight meets an inviting
+                    ambiance. Nestled in the heart of the city, our eatery is a haven for food
+                    enthusiasts seeking a memorable dining experience. </p>
+                  <div class="icon text-center">
+                    <ul>
+
+                      <li><a href="#"><span class="fa-solid fa-thumbs-up"></span></a></li>
+                      <li><a href="#"><span class="fa-solid fa-thumbs-down"></span></a></li>
+                      <li><a href="#"><span class="fa-solid fa-share"></span></a></li>
+
+                    </ul>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="resto-box">
+                <div class="resto-img text-center">
+                  <img src="assets/image/card-images/beer.png" width="100%" alt="">
+                </div>
+                <div class="resto-text">
+                  <h2 class="text-center">Bar</h2>
+                  <p> Welcome to our charming restaurant & Bar, Our talented chefs craft a diverse
+                    menu that caters to all tastes, from classic
+                    comfort foods to innovative and contemporary culinary creations.</p>
+                  <div class="icon text-center">
+                    <ul>
+
+                      <li><a href="#"><span class="fa-solid fa-thumbs-up"></span></a></li>
+                      <li><a href="#"><span class="fa-solid fa-thumbs-down"></span></a></li>
+                      <li><a href="#"><span class="fa-solid fa-share"></span></a></li>
+                    </ul>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="resto-box">
+                <div class="resto-img text-center">
+                  <img src="assets/image/card-images/night-club--01.png" width="100%" alt="">
+                </div>
+                <div class="resto-text">
+                  <h2 class="text-center">Banquet Hall</h2>
+                  <p>Welcome to our charming restaurant & Club,is the epitome of elegance and charm.
+                    Nestled in the heart of the city, . our banquet hall can accommodate a wide
+                    range of guest numbers while providing
+                    an unforgettable atmosphere. </p>
+                  <div class="icon text-center">
+                    <ul>
+
+                      <li><a href="#"><span class="fa-solid fa-thumbs-up"></span></a></li>
+                      <li><a href="#"><span class="fa-solid fa-thumbs-down"></span></a></li>
+                      <li><a href="#"><span class="fa-solid fa-share"></span></a></li>
+                    </ul>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="row">
+            <div class="col-md-4">
+              <div class="resto-box">
+                <div class="resto-img text-center">
+                  <img src="assets/image/card-images/de.png" width="100%" alt="">
+                </div>
+                <div class="resto-text">
+                  <h2 class="text-center">Food Quality</h2>
+                  <p>Welcome to our charming restaurant, Our culinary team, driven by passion and
+                    expertise, meticulously crafts each dish to perfection, ensuring a symphony of
+                    flavors that captivate the palate. </p>
+                  <div class="icon text-center">
+                    <ul>
+
+                      <li><a href="#"><span class="fa-solid fa-thumbs-up"></span></a></li>
+                      <li><a href="#"><span class="fa-solid fa-thumbs-down"></span></a></li>
+                      <li><a href="#"><span class="fa-solid fa-share"></span></a></li>
+                    </ul>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="resto-box">
+                <div class="resto-img text-center">
+                  <img src="assets/image/card-images/hot.png" width="100%" alt="">
+                </div>
+                <div class="resto-text">
+                  <h2 class="text-center">Hot and Delicious</h2>
+                  <p>Our menu is a tantalizing fusion of flavors that promise to ignite your taste
+                    buds and leave you craving for more. From sizzling appetizers that tease the
+                    palate to mouthwatering main courses that deliver an explosion of tastes.</p>
+                  <div class="icon text-center">
+                    <ul>
+
+                      <li><a href="#"><span class="fa-solid fa-thumbs-up"></span></a></li>
+                      <li><a href="#"><span class="fa-solid fa-thumbs-down"></span></a></li>
+                      <li><a href="#"><span class="fa-solid fa-share"></span></a></li>
+                    </ul>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-md-4">
+              <div class="resto-box">
+                <div class="resto-img text-center">
+                  <img src="assets/image/card-images/music.png" width="100%" alt="">
+                </div>
+                <div class="resto-text">
+                  <h2 class="text-center">Music</h2>
+                  <p>Dance into the rhythm of the night at our vibrant club, where the beats are as
+                    electric as the atmosphere. Our DJ is ready to curate a musical journey that
+                    transcends genres. </p>
+                  <div class="icon text-center">
+                    <ul>
+
+                      <li><a href="#"><span class="fa-solid fa-thumbs-up"></span></a></li>
+                      <li><a href="#"><span class="fa-solid fa-thumbs-down"></span></a></li>
+                      <li><a href="#"><span class="fa-solid fa-share"></span></a></li>
+                    </ul>
+
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+  </div>
+  </section>
+
+
+
+  <style>
+    /* =========================
+       Services Section Styling
+       ========================= */
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: #fff;
+      color: #333;
+    }
+
+    .services-section {
+      position: relative;
+      padding: 100px 0;
+      overflow: hidden;
+    }
+
+    .services-section .left-bg,
+    .services-section .right-bg {
+      position: absolute;
+      top: 0;
+      z-index: 0;
+      opacity: 0.3;
+    }
+
+    .services-section .left-bg {
+      left: 0;
+      max-width: 200px;
+    }
+
+    .services-section .right-bg {
+      right: 0;
+      max-width: 200px;
+    }
+
+    .services-section .auto-container {
+      position: relative;
+      z-index: 2;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 15px;
+    }
+
+    .services-section .title-box {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    .services-section .title-box .subtitle {
+      font-size: 14px;
+      font-weight: 600;
+      color: #ff6b35;
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .services-section .title-box .pattern-image {
+      margin: 10px 0;
+    }
+
+    .services-section .title-box h3 {
+      font-size: 20px;
+      font-weight: 500;
+      color: #fdf8f8;
+      line-height: 1.6em;
+    }
+
+    .services-section .title-box h3 .theme_color {
+      color: #ff6b35;
+      font-weight: 600;
+    }
+
+    /* Row and Columns */
+    .services-section .row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+    }
+
+    .services-section .s-col,
+    .services-section .image-col {
+      flex: 1 1 calc(33.333% - 30px);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .services-section .inner {
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    /* Service Blocks */
+    .s-block {
+      background: #fafafa;
+      border-radius: 15px;
+      padding: 25px 20px;
+      text-align: center;
+      transition: all 0.3s ease-in-out;
+      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    }
+
+    .s-block.alternate {
+      background: #fff;
+      border: 1px solid #eee;
+    }
+
+    .s-block:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .s-block .icon-box {
+      margin-bottom: 15px;
+    }
+
+    .s-block .icon-box img {
+      max-width: 70px;
+    }
+
+    .s-block h4 {
+      font-size: 18px;
+      font-weight: 600;
+      margin-bottom: 10px;
+      color: #222;
+    }
+
+    .s-block .text {
+      font-size: 15px;
+      color: #666;
+      line-height: 1.6em;
+    }
+
+    /* Image Column */
+    .image-col .image-box {
+      text-align: center;
+    }
+
+    .image-col .image-box img {
+      max-width: 100%;
+      border-radius: 20px;
+      box-shadow: 0 6px 25px rgba(0, 0, 0, 0.1);
+    }
+
+    /* =====================
+       Responsive Design
+       ===================== */
+    @media (max-width: 991px) {
+      .services-section {
+        padding: 70px 0;
+      }
+
+      .services-section .s-col,
+      .services-section .image-col {
+        flex: 1 1 calc(50% - 20px);
+      }
+
+      .services-section .title-box h3 {
+        font-size: 18px;
+      }
+    }
+
+    @media (max-width: 767px) {
+      .services-section {
+        padding: 50px 0;
+      }
+
+      .services-section .s-col,
+      .services-section .image-col {
+        flex: 1 1 100%;
+      }
+
+      .services-section .title-box h3 {
+        font-size: 16px;
+      }
+
+      .s-block {
+        padding: 20px;
+      }
+    }
+  </style>
+
+
+  <!-- Services Section -->
+
+
+  <footer class="sc-footer text-light pt-5">
+    <div class="container">
+      <div class="row gy-4 align-items-center">
+
+        <!-- Left Column: Contact Info -->
+        <div class="col-lg-6">
+          <h2 class="fw-bold mb-3">Contact Us</h2>
+          <p class="mb-1"><i class="bi bi-geo-alt-fill me-2"></i> House No. 306, The Grown Kitchen, Ratan Phoolwa Road,
+            Sant Ram Road, Asola Extention, Fatehpur Beri, New Delhi, Delhi 110074</p>
+          <p class="mb-1"><i class="bi bi-envelope-fill me-2"></i> <a href="mailto:info@saltcatering.net"
+              class="text-light text-decoration-none">info@thegrownkitchen.com</a></p>
+          <p class="mb-3"><i class="bi bi-telephone-fill me-2"></i> +91-89202 03942 | +91- 8130443053 </p>
+
+          <!-- Social Icons -->
+          <div class="d-flex gap-3">
+                 <a href="https://www.facebook.com/people/The-Grown-Kitchen/61579267481612/#" class="social-link"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/thegrownkitchen/" class="social-link"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.youtube.com/@TheGrownKitchen" class="social-link"><i class="bi bi-youtube"></i></a>
+          </div>
+        </div>
+
+        <!-- Right Column: Image -->
+        <div class="col-lg-6 text-center">
+          <img src="assets/image/card-images/footertgk.webp" alt="Cooking Image" class="img-fluid rounded shadow-lg">
+        </div>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div class="footer-bottom text-center mt-4 pt-3 border-top border-secondary">
+        <p class="mb-0 small">&copy; 2025 The Grown Kitchen All Rights Reserved. Degin By Yours IT Services</p>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- Floating Contact Button -->
+  <a href="#contact" class="contact-btn">
+    <i class="bi bi-chat-left-text"></i> Contact Us
+  </a>
+
+
+
+
+
+  <script>
+    document.querySelectorAll('.video-thumb').forEach(thumb => {
+      thumb.addEventListener('click', function () {
+        const videoUrl = this.getAttribute('data-video');
+        const modal = document.getElementById('video-modal');
+        const videoPlayer = document.getElementById('modal-video');
+
+        videoPlayer.src = videoUrl;
+        modal.style.display = 'flex';
+      });
+    });
+
+    document.querySelector('.close-btn').addEventListener('click', () => {
+      const modal = document.getElementById('video-modal');
+      const videoPlayer = document.getElementById('modal-video');
+
+      modal.style.display = 'none';
+      videoPlayer.pause();
+      videoPlayer.src = '';
+    });
+
+    window.addEventListener('click', (e) => {
+      const modal = document.getElementById('video-modal');
+      if (e.target === modal) {
+        modal.style.display = 'none';
+        const videoPlayer = document.getElementById('modal-video');
+        videoPlayer.pause();
+        videoPlayer.src = '';
+      }
+    });
+
+  </script>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/correct.js"></script>
+  <!-- Icons (Optional, if using Bootstrap Icons) -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+</body>
+
+</html>
